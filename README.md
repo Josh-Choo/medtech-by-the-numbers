@@ -6,9 +6,12 @@ Each report answers one question with 1–3 charts and three takeaways. Everythi
 
 ## Reports
 
-| Date | Report | Data |
-|---|---|---|
-| 2026-11-17 | [FDA's AI Device Boom, in Three Charts](reports/2026-10-14_fda-ai-devices/draft.md) | U.S. FDA AI-Enabled Medical Devices List (as of 2026-10-14) |
+| # | Published | Report | Key finding | Data | Code |
+|---|---|---|---|---|---|
+| 1 | 2026-11-17 | [FDA's AI Device Boom, in Three Charts](https://medtechbynumbers.substack.com/p/fdas-ai-device-boom-in-three-charts) | Record 335 AI-enabled authorizations in 2025; three in four reviewed by radiology | FDA AI-Enabled Medical Devices List (as of 2026-10-14) | [folder](reports/2026-10-14_fda-ai-devices/) |
+| 2 | 2026-11-24 | [Korea Is No. 2 in FDA 510(k)s. Here's What's Changing.](https://medtechbynumbers.substack.com/p/korea-is-no-2-in-fda-510ks-heres) | Korea has been No. 2 outside the U.S. for a decade; its 2023 peak and drop were mostly dental; Korean 510(k)s take about a month longer | openFDA 510(k) (as of 2026-11-20) | [folder](reports/2026-11-20_510k-by-country/) |
+
+New reports are added here after they are published.
 
 ## Data sources
 
@@ -24,11 +27,14 @@ Raw downloads are not stored in this repository; the scripts in `src/` fetch the
 ## Structure
 
 ```
-src/          shared code: data fetchers (fetch_*.py), chart style, config
+src/          shared code: data fetchers (fetch_*.py), chart style, Tableau export, config
 templates/    starting files for a new report
 reports/      one folder per report: analysis.py, charts/, output/, draft.md, sources.md
-data/tableau/ cleaned CSV outputs (long format, UTF-8)
+data/tableau/ cleaned CSV outputs, one per report, all in the same long format:
+              topic | view | category | year | metric | value | unit | source | as_of
 ```
+
+Every chart footer carries its source and data date; `save_chart` refuses to save a chart without them.
 
 ## Run it
 

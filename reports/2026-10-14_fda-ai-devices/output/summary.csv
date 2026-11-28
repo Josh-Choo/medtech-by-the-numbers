@@ -1,53 +1,53 @@
-﻿topic,view,category,year,metric,value,source,as_of
-fda_ai_devices,by_year,all,2016,authorizations,18.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Radiology,2016,authorizations,11.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Non-radiology,2016,authorizations,7.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,all,2017,authorizations,27.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Radiology,2017,authorizations,16.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Non-radiology,2017,authorizations,11.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,all,2018,authorizations,65.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Radiology,2018,authorizations,40.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Non-radiology,2018,authorizations,25.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,all,2019,authorizations,80.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Radiology,2019,authorizations,51.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Non-radiology,2019,authorizations,29.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,all,2020,authorizations,114.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Radiology,2020,authorizations,99.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Non-radiology,2020,authorizations,15.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,all,2021,authorizations,129.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Radiology,2021,authorizations,110.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Non-radiology,2021,authorizations,19.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,all,2022,authorizations,162.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Radiology,2022,authorizations,138.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Non-radiology,2022,authorizations,24.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,all,2023,authorizations,226.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Radiology,2023,authorizations,178.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Non-radiology,2023,authorizations,48.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,all,2024,authorizations,235.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Radiology,2024,authorizations,183.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Non-radiology,2024,authorizations,52.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,all,2025,authorizations,335.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Radiology,2025,authorizations,254.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_year,Non-radiology,2025,authorizations,81.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Radiology,2025,authorizations,254.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Cardiovascular,2025,authorizations,30.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Neurology,2025,authorizations,19.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Gastroenterology-Urology,2025,authorizations,8.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Anesthesiology,2025,authorizations,8.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Pathology,2025,authorizations,4.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Hematology,2025,authorizations,3.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Orthopedic,2025,authorizations,3.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,General and Plastic Surgery,2025,authorizations,2.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Obstetrics and Gynecology,2025,authorizations,2.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Ophthalmic,2025,authorizations,1.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_panel,Microbiology,2025,authorizations,1.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_product_code_2023_2025,QIH — Automated image processing software,2025,authorizations,200.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_product_code_2023_2025,IYN — Ultrasound imaging system,2025,authorizations,70.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_product_code_2023_2025,LNH — MRI system,2025,authorizations,52.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_product_code_2023_2025,LLZ — Radiological image processing,2025,authorizations,44.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_product_code_2023_2025,JAK — CT system,2025,authorizations,42.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_product_code_2023_2025,QAS — Triage & notification software,2025,authorizations,38.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_product_code_2023_2025,MYN — Medical image analyzer,2025,authorizations,26.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_product_code_2023_2025,QKB — Radiation therapy image software,2025,authorizations,19.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_product_code_2023_2025,QFM — Lesion prioritization software,2025,authorizations,17.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
-fda_ai_devices,by_product_code_2023_2025,QNP — GI lesion detection software,2025,authorizations,14.0,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+﻿topic,view,category,year,metric,value,unit,source,as_of
+fda_ai_devices,by_year,All,2016,authorizations,18.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2016,authorizations,11.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2016,authorizations,7.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2017,authorizations,27.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2017,authorizations,16.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2017,authorizations,11.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2018,authorizations,65.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2018,authorizations,40.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2018,authorizations,25.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2019,authorizations,80.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2019,authorizations,51.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2019,authorizations,29.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2020,authorizations,114.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2020,authorizations,99.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2020,authorizations,15.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2021,authorizations,129.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2021,authorizations,110.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2021,authorizations,19.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2022,authorizations,162.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2022,authorizations,138.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2022,authorizations,24.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2023,authorizations,226.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2023,authorizations,178.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2023,authorizations,48.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2024,authorizations,235.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2024,authorizations,183.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2024,authorizations,52.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2025,authorizations,335.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2025,authorizations,254.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2025,authorizations,81.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Radiology,2025,authorizations,254.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Cardiovascular,2025,authorizations,30.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Neurology,2025,authorizations,19.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Gastroenterology-Urology,2025,authorizations,8.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Anesthesiology,2025,authorizations,8.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Pathology,2025,authorizations,4.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Hematology,2025,authorizations,3.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Orthopedic,2025,authorizations,3.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,General and Plastic Surgery,2025,authorizations,2.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Obstetrics and Gynecology,2025,authorizations,2.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Ophthalmic,2025,authorizations,1.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Microbiology,2025,authorizations,1.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,QIH — Automated image processing software,2025,authorizations,200.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,IYN — Ultrasound imaging system,2025,authorizations,70.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,LNH — MRI system,2025,authorizations,52.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,LLZ — Radiological image processing,2025,authorizations,44.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,JAK — CT system,2025,authorizations,42.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,QAS — Triage & notification software,2025,authorizations,38.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,MYN — Medical image analyzer,2025,authorizations,26.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,QKB — Radiation therapy image software,2025,authorizations,19.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,QFM — Lesion prioritization software,2025,authorizations,17.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,QNP — GI lesion detection software,2025,authorizations,14.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14

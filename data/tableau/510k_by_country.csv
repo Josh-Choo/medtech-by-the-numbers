@@ -1,0 +1,556 @@
+﻿topic,view,category,year,metric,value,unit,source,as_of
+510k_by_country,by_country,AD,2016,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2016,510k_clearances,30.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2016,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2016,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2016,510k_clearances,47.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2016,510k_clearances,53.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2016,510k_clearances,178.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CR,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2016,510k_clearances,119.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2016,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,EG,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2016,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2016,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2016,510k_clearances,61.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2016,510k_clearances,51.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2016,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2016,510k_clearances,80.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2016,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2016,510k_clearances,52.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2016,510k_clearances,77.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2016,510k_clearances,133.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2016,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LT,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MC,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2016,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2016,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2016,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,RS,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2016,510k_clearances,31.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2016,510k_clearances,46.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2016,510k_clearances,1810.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AD,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2017,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2017,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2017,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2017,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BY,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2017,510k_clearances,43.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2017,510k_clearances,78.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2017,510k_clearances,230.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CR,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2017,510k_clearances,104.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2017,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2017,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2017,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2017,510k_clearances,80.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2017,510k_clearances,58.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2017,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2017,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2017,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2017,510k_clearances,67.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IM,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2017,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2017,510k_clearances,55.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2017,510k_clearances,78.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2017,510k_clearances,125.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2017,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LT,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2017,510k_clearances,39.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2017,510k_clearances,25.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2017,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2017,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PH,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PK,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2017,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2017,510k_clearances,34.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2017,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2017,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2017,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2017,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TT,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2017,510k_clearances,55.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2017,510k_clearances,1915.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2017,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2017,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AD,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2018,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2018,510k_clearances,21.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2018,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2018,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2018,510k_clearances,38.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2018,510k_clearances,65.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2018,510k_clearances,241.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CZ,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2018,510k_clearances,96.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2018,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2018,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2018,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2018,510k_clearances,50.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2018,510k_clearances,61.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2018,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2018,510k_clearances,73.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2018,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2018,510k_clearances,67.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2018,510k_clearances,83.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2018,510k_clearances,146.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MC,2018,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2018,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2018,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2018,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2018,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2018,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PT,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2018,510k_clearances,29.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2018,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2018,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2018,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2018,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2018,510k_clearances,75.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2018,510k_clearances,1801.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VG,2018,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2018,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2019,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2019,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2019,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2019,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2019,510k_clearances,66.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2019,510k_clearances,77.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2019,510k_clearances,238.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CO,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CZ,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2019,510k_clearances,103.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2019,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2019,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2019,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2019,510k_clearances,53.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2019,510k_clearances,49.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2019,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2019,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2019,510k_clearances,76.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2019,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2019,510k_clearances,59.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,JO,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2019,510k_clearances,90.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2019,510k_clearances,122.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2019,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2019,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2019,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2019,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PT,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,RU,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2019,510k_clearances,26.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2019,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SM,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2019,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2019,510k_clearances,61.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2019,510k_clearances,1678.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2019,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2020,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2020,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2020,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2020,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BY,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2020,510k_clearances,48.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2020,510k_clearances,72.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2020,510k_clearances,301.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2020,510k_clearances,110.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2020,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2020,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2020,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2020,510k_clearances,45.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2020,510k_clearances,48.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GE,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GR,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2020,510k_clearances,21.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2020,510k_clearances,68.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2020,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2020,510k_clearances,61.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,JO,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2020,510k_clearances,65.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2020,510k_clearances,147.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2020,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LU,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MC,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2020,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2020,510k_clearances,21.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2020,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2020,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2020,510k_clearances,28.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2020,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2020,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2020,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2020,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2020,510k_clearances,47.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2020,510k_clearances,1640.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2020,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2020,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2021,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2021,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2021,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2021,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2021,510k_clearances,45.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2021,510k_clearances,64.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2021,510k_clearances,625.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CO,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2021,510k_clearances,99.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2021,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2021,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2021,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2021,510k_clearances,59.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2021,510k_clearances,59.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GR,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HR,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2021,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2021,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2021,510k_clearances,64.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IM,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2021,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2021,510k_clearances,52.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2021,510k_clearances,60.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2021,510k_clearances,163.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LU,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MU,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2021,510k_clearances,40.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2021,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2021,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PH,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PK,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,RU,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2021,510k_clearances,24.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2021,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SK,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2021,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2021,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2021,510k_clearances,33.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2021,510k_clearances,1396.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2021,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2022,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2022,510k_clearances,24.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2022,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BG,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2022,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2022,510k_clearances,44.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2022,510k_clearances,53.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2022,510k_clearances,613.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2022,510k_clearances,89.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2022,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2022,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2022,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2022,510k_clearances,60.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2022,510k_clearances,44.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2022,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2022,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2022,510k_clearances,27.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2022,510k_clearances,83.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2022,510k_clearances,35.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2022,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2022,510k_clearances,49.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2022,510k_clearances,74.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,KP,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2022,510k_clearances,168.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LK,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LT,2022,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LU,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MC,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MU,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2022,510k_clearances,55.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2022,510k_clearances,25.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2022,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2022,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PT,2022,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,RU,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2022,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2022,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2022,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SK,2022,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2022,510k_clearances,15.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2022,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2022,510k_clearances,71.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2022,510k_clearances,1493.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2022,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2022,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AD,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2023,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2023,510k_clearances,26.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2023,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2023,510k_clearances,21.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2023,510k_clearances,54.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2023,510k_clearances,62.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2023,510k_clearances,508.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CZ,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2023,510k_clearances,116.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2023,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,EG,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2023,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2023,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2023,510k_clearances,64.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2023,510k_clearances,68.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GR,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2023,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2023,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2023,510k_clearances,26.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2023,510k_clearances,108.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2023,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2023,510k_clearances,56.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2023,510k_clearances,48.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,KE,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,KH,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2023,510k_clearances,218.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,KY,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2023,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2023,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2023,510k_clearances,29.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2023,510k_clearances,33.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2023,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2023,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PK,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PR,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SA,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2023,510k_clearances,15.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2023,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2023,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2023,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2023,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2023,510k_clearances,44.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,UA,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2023,510k_clearances,1625.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2023,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2023,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AD,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2024,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2024,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2024,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BB,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2024,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BG,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2024,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2024,510k_clearances,55.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2024,510k_clearances,56.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2024,510k_clearances,509.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2024,510k_clearances,109.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2024,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,EG,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2024,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2024,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2024,510k_clearances,60.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2024,510k_clearances,58.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GR,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2024,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2024,510k_clearances,26.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2024,510k_clearances,82.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2024,510k_clearances,28.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2024,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2024,510k_clearances,50.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2024,510k_clearances,57.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2024,510k_clearances,190.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LV,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MU,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2024,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2024,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2024,510k_clearances,24.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2024,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2024,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PE,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PK,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2024,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PR,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PT,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2024,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2024,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2024,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SK,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2024,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2024,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2024,510k_clearances,63.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2024,510k_clearances,1493.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2024,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2024,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2025,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2025,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2025,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2025,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BG,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2025,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BY,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2025,510k_clearances,51.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2025,510k_clearances,63.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CL,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2025,510k_clearances,535.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CZ,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2025,510k_clearances,105.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2025,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,EG,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2025,510k_clearances,30.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2025,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2025,510k_clearances,89.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2025,510k_clearances,57.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GR,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2025,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HR,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2025,510k_clearances,25.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2025,510k_clearances,86.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2025,510k_clearances,15.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2025,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2025,510k_clearances,54.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2025,510k_clearances,86.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2025,510k_clearances,156.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,KY,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LT,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MU,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2025,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2025,510k_clearances,31.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2025,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2025,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PK,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PT,2025,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2025,510k_clearances,26.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2025,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SK,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SV,2025,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2025,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2025,510k_clearances,66.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2025,510k_clearances,1526.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2025,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2016,510k_clearances,33.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2016,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2016,510k_clearances,37.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2016,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2016,510k_clearances,31.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2017,510k_clearances,34.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2017,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2017,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2017,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2017,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2018,510k_clearances,37.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2018,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2018,510k_clearances,35.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2018,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2018,510k_clearances,28.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2019,510k_clearances,30.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2019,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2019,510k_clearances,35.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2019,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2019,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2020,510k_clearances,54.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2020,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2020,510k_clearances,34.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2020,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2020,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2021,510k_clearances,39.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2021,510k_clearances,21.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2021,510k_clearances,45.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2021,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2021,510k_clearances,42.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2022,510k_clearances,41.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2022,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2022,510k_clearances,46.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2022,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2022,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2023,510k_clearances,73.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2023,510k_clearances,34.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2023,510k_clearances,45.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2023,510k_clearances,33.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2023,510k_clearances,33.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2024,510k_clearances,58.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2024,510k_clearances,36.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2024,510k_clearances,36.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2024,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2024,510k_clearances,38.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2025,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2025,510k_clearances,40.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2025,510k_clearances,40.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2025,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2025,510k_clearances,28.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2016,510k_clearances,15.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2017,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2018,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2019,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2020,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2021,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2022,510k_clearances,15.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2023,510k_clearances,42.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2024,510k_clearances,27.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2025,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2016,median_days,155.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2016,median_days,188.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2016,median_days,125.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2017,median_days,147.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2017,median_days,136.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2017,median_days,113.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2018,median_days,188.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2018,median_days,152.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2018,median_days,110.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2019,median_days,158.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2019,median_days,136.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2019,median_days,109.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2020,median_days,155.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2020,median_days,149.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2020,median_days,110.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2021,median_days,155.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2021,median_days,158.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2021,median_days,123.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2022,median_days,143.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2022,median_days,145.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2022,median_days,134.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2023,median_days,144.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2023,median_days,140.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2023,median_days,123.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2024,median_days,130.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2024,median_days,157.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2024,median_days,118.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2025,median_days,125.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2025,median_days,151.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2025,median_days,117.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20

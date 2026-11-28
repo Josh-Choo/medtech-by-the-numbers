@@ -137,21 +137,16 @@ for size, suffix in [("wide", ""), ("portrait", "_portrait")]:
     chart_panels(size, CHARTS / f"02_by_panel_2025{suffix}.png")
     chart_codes(size, CHARTS / f"03_top_product_codes{suffix}.png")
 
-# ── 4. 결과 저장 (long format: 한 행 = 값 하나) ────────
+# ── 4. 결과 저장 (공통 형식: src/tableau.py) ─────────────
+from tableau import save_tidy
+
 rows = []
 for y, r in by_year.iterrows():
-    rows += [("by_year", "all", y, "authorizations", r.total),
-             ("by_year", "Radiology", y, "authorizations", r.radiology),
-             ("by_year", "Non-radiology", y, "authorizations", r.non_radiology)]
+    rows += [("by_year", "All", y, "authorizations", r.total, "count"),
+             ("by_year", "Radiology", y, "authorizations", r.radiology, "count"),
+             ("by_year", "Non-radiology", y, "authorizations", r.non_radiology, "count")]
 for p, n in panel_2025.items():
-    rows.append(("by_panel", p, 2025, "authorizations", n))
-for c, r in codes.iterrows():
-    rows.append(("by_product_code_2023_2025", f"{c} — {r.label}", 2025, "authorizations", r["count"]))
-tidy = pd.DataFrame(rows, columns=["view", "category", "year", "metric", "value"])
-tidy.insert(0, "topic", "fda_ai_devices")
-tidy["source"] = SOURCE_LABEL
-tidy["as_of"] = AS_OF
-tidy.to_csv(OUTPUT / "summary.csv", index=False, encoding="utf-8-sig")
-DATA_TABLEAU.mkdir(parents=True, exist_ok=True)
-tidy.to_csv(DATA_TABLEAU / "fda_ai_devices.csv", index=False, encoding="utf-8-sig")
-print("\n저장 완료:", OUTPUT / "summary.csv")
+    rows.append(("by_panel_2025", p, 2025, "authorizations", n, "count"))
+for c, r in codes.iterrows():  # 2023–2025 합계라서 year는 마지막 해(2025)로 적어요
+    rows.append(("by_product_code_2023_2025", f"{c} — {r.label}", 2025, "authorizations", r["count"], "count"))
+save_tidy(rows, topic="fda_ai_devices", source=SOURCE_LABEL, as_of=AS_OF, output_dir=OUTPUT)
