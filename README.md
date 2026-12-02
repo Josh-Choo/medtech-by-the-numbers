@@ -10,6 +10,7 @@ Each report answers one question with 1–3 charts and three takeaways. Everythi
 |---|---|---|---|---|---|
 | 1 | 2026-11-17 | [FDA's AI Device Boom, in Three Charts](https://medtechbynumbers.substack.com/p/fdas-ai-device-boom-in-three-charts) | Record 335 AI-enabled authorizations in 2025; three in four reviewed by radiology | FDA AI-Enabled Medical Devices List (as of 2026-10-14) | [folder](reports/2026-10-14_fda-ai-devices/) |
 | 2 | 2026-11-24 | [Korea Is No. 2 in FDA 510(k)s. Here's What's Changing.](https://medtechbynumbers.substack.com/p/korea-is-no-2-in-fda-510ks-heres) | Korea has been No. 2 outside the U.S. for a decade; its 2023 peak and drop were mostly dental; Korean 510(k)s take about a month longer | openFDA 510(k) (as of 2026-11-20) | [folder](reports/2026-11-20_510k-by-country/) |
+| 3 | 2026-12-01 | [Korea's Medical Device Licenses: A Decade in Three Charts](https://medtechbynumbers.substack.com/p/koreas-medical-device-licenses-a) | Korea licenses 7,000–8,000 devices a year; Korean-made devices caught up with imports; four in five high-risk (Class 3–4) licenses go to Korean-made devices | Korea MFDS device licenses via data.go.kr (as of 2026-11-25) | [folder](reports/2026-11-25_korea-mfds-approvals/) |
 
 New reports are added here after they are published.
 
