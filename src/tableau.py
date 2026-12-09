@@ -41,3 +41,20 @@ def save_tidy(rows, topic: str, source: str, as_of: str, output_dir: Path) -> pd
     df.to_csv(DATA_TABLEAU / f"{topic}.csv", index=False, encoding="utf-8-sig")
     print(f"저장 완료: {output_dir / 'summary.csv'} ({len(df):,}행)")
     return df
+
+
+def combine_all() -> Path:
+    """data/tableau/의 편별 CSV를 하나로 이어 붙여요 (SQL의 UNION ALL).
+    Tableau에서는 이 파일 하나만 연결하면 돼요."""
+    files = sorted(f for f in DATA_TABLEAU.glob("*.csv") if f.name != COMBINED)
+    df = pd.concat([pd.read_csv(f, encoding="utf-8-sig") for f in files], ignore_index=True)[COLUMNS]
+    out = DATA_TABLEAU / COMBINED
+    df.to_csv(out, index=False, encoding="utf-8-sig")
+    print(f"합쳤어요: {out} ({len(files)}개 파일, {len(df):,}행)")
+    return out
+
+
+COMBINED = "all_reports.csv"
+
+if __name__ == "__main__":
+    combine_all()

@@ -1,0 +1,1288 @@
+﻿topic,view,category,year,metric,value,unit,source,as_of
+510k_by_country,by_country,AD,2016,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2016,510k_clearances,30.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2016,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2016,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2016,510k_clearances,47.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2016,510k_clearances,53.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2016,510k_clearances,178.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CR,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2016,510k_clearances,119.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2016,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,EG,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2016,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2016,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2016,510k_clearances,61.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2016,510k_clearances,51.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2016,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2016,510k_clearances,80.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2016,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2016,510k_clearances,52.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2016,510k_clearances,77.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2016,510k_clearances,133.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2016,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LT,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MC,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2016,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2016,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2016,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,RS,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2016,510k_clearances,31.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2016,510k_clearances,46.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2016,510k_clearances,1810.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2016,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2016,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AD,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2017,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2017,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2017,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2017,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BY,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2017,510k_clearances,43.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2017,510k_clearances,78.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2017,510k_clearances,230.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CR,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2017,510k_clearances,104.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2017,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2017,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2017,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2017,510k_clearances,80.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2017,510k_clearances,58.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2017,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2017,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2017,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2017,510k_clearances,67.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IM,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2017,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2017,510k_clearances,55.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2017,510k_clearances,78.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2017,510k_clearances,125.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2017,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LT,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2017,510k_clearances,39.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2017,510k_clearances,25.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2017,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2017,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PH,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PK,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2017,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2017,510k_clearances,34.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2017,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2017,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2017,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2017,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TT,2017,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2017,510k_clearances,55.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2017,510k_clearances,1915.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2017,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2017,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AD,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2018,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2018,510k_clearances,21.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2018,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2018,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2018,510k_clearances,38.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2018,510k_clearances,65.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2018,510k_clearances,241.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CZ,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2018,510k_clearances,96.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2018,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2018,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2018,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2018,510k_clearances,50.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2018,510k_clearances,61.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2018,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2018,510k_clearances,73.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2018,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2018,510k_clearances,67.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2018,510k_clearances,83.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2018,510k_clearances,146.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MC,2018,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2018,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2018,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2018,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2018,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2018,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PT,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2018,510k_clearances,29.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2018,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2018,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2018,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2018,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2018,510k_clearances,75.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2018,510k_clearances,1801.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VG,2018,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2018,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2018,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2019,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2019,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2019,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2019,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2019,510k_clearances,66.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2019,510k_clearances,77.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2019,510k_clearances,238.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CO,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CZ,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2019,510k_clearances,103.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2019,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2019,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2019,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2019,510k_clearances,53.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2019,510k_clearances,49.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2019,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2019,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2019,510k_clearances,76.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2019,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2019,510k_clearances,59.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,JO,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2019,510k_clearances,90.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2019,510k_clearances,122.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2019,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2019,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2019,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2019,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PT,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,RU,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2019,510k_clearances,26.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2019,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SM,2019,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2019,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2019,510k_clearances,61.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2019,510k_clearances,1678.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2019,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2019,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2020,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2020,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2020,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2020,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BY,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2020,510k_clearances,48.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2020,510k_clearances,72.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2020,510k_clearances,301.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2020,510k_clearances,110.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2020,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2020,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2020,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2020,510k_clearances,45.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2020,510k_clearances,48.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GE,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GR,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2020,510k_clearances,21.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2020,510k_clearances,68.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2020,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2020,510k_clearances,61.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,JO,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2020,510k_clearances,65.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2020,510k_clearances,147.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2020,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LU,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MC,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2020,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2020,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2020,510k_clearances,21.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2020,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2020,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2020,510k_clearances,28.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2020,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2020,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2020,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2020,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2020,510k_clearances,47.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2020,510k_clearances,1640.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2020,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2020,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2021,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2021,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2021,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2021,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2021,510k_clearances,45.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2021,510k_clearances,64.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2021,510k_clearances,625.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CO,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2021,510k_clearances,99.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2021,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2021,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2021,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2021,510k_clearances,59.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2021,510k_clearances,59.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GR,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HR,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2021,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2021,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2021,510k_clearances,64.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IM,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2021,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2021,510k_clearances,52.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2021,510k_clearances,60.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2021,510k_clearances,163.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LU,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MU,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2021,510k_clearances,40.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2021,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2021,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PH,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PK,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,RU,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2021,510k_clearances,24.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2021,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SK,2021,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2021,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2021,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2021,510k_clearances,33.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2021,510k_clearances,1396.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2021,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2021,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2022,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2022,510k_clearances,24.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2022,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BG,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2022,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2022,510k_clearances,44.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2022,510k_clearances,53.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2022,510k_clearances,613.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2022,510k_clearances,89.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2022,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2022,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2022,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2022,510k_clearances,60.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2022,510k_clearances,44.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2022,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ID,2022,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2022,510k_clearances,27.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2022,510k_clearances,83.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2022,510k_clearances,35.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2022,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2022,510k_clearances,49.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2022,510k_clearances,74.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,KP,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2022,510k_clearances,168.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LK,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LT,2022,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LU,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MC,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MU,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2022,510k_clearances,55.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2022,510k_clearances,25.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2022,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2022,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PT,2022,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,RU,2022,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2022,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2022,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2022,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SK,2022,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2022,510k_clearances,15.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2022,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2022,510k_clearances,71.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2022,510k_clearances,1493.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2022,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2022,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AD,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2023,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2023,510k_clearances,26.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2023,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2023,510k_clearances,21.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2023,510k_clearances,54.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2023,510k_clearances,62.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2023,510k_clearances,508.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CZ,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2023,510k_clearances,116.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2023,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,EG,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2023,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2023,510k_clearances,11.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2023,510k_clearances,64.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2023,510k_clearances,68.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GR,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2023,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2023,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2023,510k_clearances,26.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2023,510k_clearances,108.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2023,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2023,510k_clearances,56.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2023,510k_clearances,48.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,KE,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,KH,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2023,510k_clearances,218.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,KY,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2023,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2023,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2023,510k_clearances,29.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2023,510k_clearances,33.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2023,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2023,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PK,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PR,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SA,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2023,510k_clearances,15.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2023,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2023,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2023,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2023,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2023,510k_clearances,44.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,UA,2023,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2023,510k_clearances,1625.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2023,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2023,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AD,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2024,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2024,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2024,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BB,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2024,510k_clearances,12.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BG,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2024,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2024,510k_clearances,55.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2024,510k_clearances,56.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2024,510k_clearances,509.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2024,510k_clearances,109.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2024,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,EG,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2024,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2024,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2024,510k_clearances,60.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2024,510k_clearances,58.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GR,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2024,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2024,510k_clearances,26.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2024,510k_clearances,82.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2024,510k_clearances,28.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2024,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2024,510k_clearances,50.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2024,510k_clearances,57.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2024,510k_clearances,190.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LV,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MU,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2024,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2024,510k_clearances,7.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2024,510k_clearances,24.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2024,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2024,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PE,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PK,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2024,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PR,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PT,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2024,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2024,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2024,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SK,2024,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2024,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2024,510k_clearances,9.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2024,510k_clearances,63.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2024,510k_clearances,1493.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2024,510k_clearances,6.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2024,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AR,2025,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,AT,2025,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Australia,2025,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Belgium,2025,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BG,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BR,2025,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,BY,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Canada,2025,510k_clearances,51.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Switzerland,2025,510k_clearances,63.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CL,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,China,2025,510k_clearances,535.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,CZ,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Germany,2025,510k_clearances,105.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Denmark,2025,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,EG,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ES,2025,510k_clearances,30.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,FI,2025,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,France,2025,510k_clearances,89.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United Kingdom,2025,510k_clearances,57.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,GR,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HK,2025,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HR,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,HU,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Ireland,2025,510k_clearances,25.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Israel,2025,510k_clearances,86.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,India,2025,510k_clearances,15.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,IS,2025,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Italy,2025,510k_clearances,54.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Japan,2025,510k_clearances,86.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,South Korea,2025,510k_clearances,156.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,KY,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LI,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,LT,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MU,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,MX,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Malaysia,2025,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Netherlands,2025,510k_clearances,31.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NO,2025,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,NZ,2025,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PK,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PL,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,PT,2025,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Sweden,2025,510k_clearances,26.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SG,2025,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SI,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SK,2025,510k_clearances,1.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,SV,2025,510k_clearances,2.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TH,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,TR,2025,510k_clearances,5.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,Taiwan,2025,510k_clearances,66.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,United States,2025,510k_clearances,1526.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,VN,2025,510k_clearances,4.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,by_country,ZA,2025,510k_clearances,3.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2016,510k_clearances,33.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2016,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2016,510k_clearances,37.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2016,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2016,510k_clearances,31.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2017,510k_clearances,34.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2017,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2017,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2017,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2017,510k_clearances,18.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2018,510k_clearances,37.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2018,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2018,510k_clearances,35.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2018,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2018,510k_clearances,28.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2019,510k_clearances,30.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2019,510k_clearances,14.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2019,510k_clearances,35.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2019,510k_clearances,23.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2019,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2020,510k_clearances,54.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2020,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2020,510k_clearances,34.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2020,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2020,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2021,510k_clearances,39.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2021,510k_clearances,21.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2021,510k_clearances,45.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2021,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2021,510k_clearances,42.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2022,510k_clearances,41.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2022,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2022,510k_clearances,46.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2022,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2022,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2023,510k_clearances,73.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2023,510k_clearances,34.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2023,510k_clearances,45.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2023,510k_clearances,33.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2023,510k_clearances,33.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2024,510k_clearances,58.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2024,510k_clearances,36.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2024,510k_clearances,36.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2024,510k_clearances,22.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2024,510k_clearances,38.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Dental,2025,510k_clearances,32.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,General & plastic surgery,2025,510k_clearances,40.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Radiology,2025,510k_clearances,40.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Orthopedic,2025,510k_clearances,16.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_by_panel,Other,2025,510k_clearances,28.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2016,510k_clearances,15.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2017,510k_clearances,19.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2018,510k_clearances,17.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2019,510k_clearances,8.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2020,510k_clearances,20.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2021,510k_clearances,13.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2022,510k_clearances,15.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2023,510k_clearances,42.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2024,510k_clearances,27.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,korea_dental_implants,"Dental implants & abutments (DZE, NHA)",2025,510k_clearances,10.0,count,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2016,median_days,155.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2016,median_days,188.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2016,median_days,125.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2017,median_days,147.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2017,median_days,136.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2017,median_days,113.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2018,median_days,188.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2018,median_days,152.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2018,median_days,110.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2019,median_days,158.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2019,median_days,136.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2019,median_days,109.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2020,median_days,155.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2020,median_days,149.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2020,median_days,110.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2021,median_days,155.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2021,median_days,158.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2021,median_days,123.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2022,median_days,143.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2022,median_days,145.5,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2022,median_days,134.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2023,median_days,144.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2023,median_days,140.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2023,median_days,123.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2024,median_days,130.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2024,median_days,157.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2024,median_days,118.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,China,2025,median_days,125.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,South Korea,2025,median_days,151.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+510k_by_country,median_days_to_decision,United States,2025,median_days,117.0,days,"U.S. FDA via openFDA, 510(k) database",2026-11-20
+fda_ai_devices,by_year,All,2016,authorizations,18.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2016,authorizations,11.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2016,authorizations,7.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2017,authorizations,27.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2017,authorizations,16.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2017,authorizations,11.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2018,authorizations,65.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2018,authorizations,40.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2018,authorizations,25.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2019,authorizations,80.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2019,authorizations,51.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2019,authorizations,29.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2020,authorizations,114.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2020,authorizations,99.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2020,authorizations,15.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2021,authorizations,129.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2021,authorizations,110.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2021,authorizations,19.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2022,authorizations,162.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2022,authorizations,138.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2022,authorizations,24.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2023,authorizations,226.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2023,authorizations,178.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2023,authorizations,48.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2024,authorizations,235.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2024,authorizations,183.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2024,authorizations,52.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,All,2025,authorizations,335.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Radiology,2025,authorizations,254.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_year,Non-radiology,2025,authorizations,81.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Radiology,2025,authorizations,254.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Cardiovascular,2025,authorizations,30.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Neurology,2025,authorizations,19.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Gastroenterology-Urology,2025,authorizations,8.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Anesthesiology,2025,authorizations,8.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Pathology,2025,authorizations,4.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Hematology,2025,authorizations,3.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Orthopedic,2025,authorizations,3.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,General and Plastic Surgery,2025,authorizations,2.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Obstetrics and Gynecology,2025,authorizations,2.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Ophthalmic,2025,authorizations,1.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_panel_2025,Microbiology,2025,authorizations,1.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,QIH — Automated image processing software,2025,authorizations,200.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,IYN — Ultrasound imaging system,2025,authorizations,70.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,LNH — MRI system,2025,authorizations,52.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,LLZ — Radiological image processing,2025,authorizations,44.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,JAK — CT system,2025,authorizations,42.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,QAS — Triage & notification software,2025,authorizations,38.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,MYN — Medical image analyzer,2025,authorizations,26.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,QKB — Radiation therapy image software,2025,authorizations,19.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,QFM — Lesion prioritization software,2025,authorizations,17.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+fda_ai_devices,by_product_code_2023_2025,QNP — GI lesion detection software,2025,authorizations,14.0,count,"U.S. FDA, AI-Enabled Medical Devices List",2026-10-14
+korea_mfds_approvals,by_class,Class 1,2016,licenses,5026.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 2,2016,licenses,2124.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 3,2016,licenses,773.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 4,2016,licenses,336.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 1,2017,licenses,5120.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 2,2017,licenses,2006.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 3,2017,licenses,814.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 4,2017,licenses,392.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 1,2018,licenses,4710.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 2,2018,licenses,2062.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 3,2018,licenses,738.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 4,2018,licenses,258.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 1,2019,licenses,5214.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 2,2019,licenses,2053.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 3,2019,licenses,697.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 4,2019,licenses,344.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 1,2020,licenses,4882.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 2,2020,licenses,2130.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 3,2020,licenses,949.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 4,2020,licenses,282.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 1,2021,licenses,4246.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 2,2021,licenses,1860.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 3,2021,licenses,803.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 4,2021,licenses,230.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 1,2022,licenses,4116.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 2,2022,licenses,1773.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 3,2022,licenses,741.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 4,2022,licenses,246.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 1,2023,licenses,4280.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 2,2023,licenses,1973.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 3,2023,licenses,727.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 4,2023,licenses,267.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 1,2024,licenses,4223.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 2,2024,licenses,2034.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 3,2024,licenses,633.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 4,2024,licenses,362.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 1,2025,licenses,4677.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 2,2025,licenses,2147.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 3,2025,licenses,555.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_class,Class 4,2025,licenses,340.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Imported,2016,licenses,4769.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Manufactured,2016,licenses,3467.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Imported,2017,licenses,4940.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Manufactured,2017,licenses,3368.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Imported,2018,licenses,4145.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Manufactured,2018,licenses,3600.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Imported,2019,licenses,4664.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Manufactured,2019,licenses,3606.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Imported,2020,licenses,3961.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Manufactured,2020,licenses,4222.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Imported,2021,licenses,3263.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Manufactured,2021,licenses,3797.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Imported,2022,licenses,3088.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Manufactured,2022,licenses,3680.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Imported,2023,licenses,3525.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Manufactured,2023,licenses,3540.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Imported,2024,licenses,3438.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Manufactured,2024,licenses,3679.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Imported,2025,licenses,3798.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,by_route,Manufactured,2025,licenses,3710.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Imported,2016,licenses,335.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Manufactured,2016,licenses,774.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Imported,2017,licenses,362.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Manufactured,2017,licenses,840.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Imported,2018,licenses,262.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Manufactured,2018,licenses,733.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Imported,2019,licenses,299.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Manufactured,2019,licenses,740.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Imported,2020,licenses,174.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Manufactured,2020,licenses,1052.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Imported,2021,licenses,223.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Manufactured,2021,licenses,799.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Imported,2022,licenses,219.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Manufactured,2022,licenses,762.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Imported,2023,licenses,180.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Manufactured,2023,licenses,797.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Imported,2024,licenses,234.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Manufactured,2024,licenses,747.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Imported,2025,licenses,178.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_mfds_approvals,class3_4_by_route,Manufactured,2025,licenses,688.0,count,"Korea MFDS, Medical Device Product Approvals (data.go.kr)",2026-11-25
+korea_us_trade,totals,All medical HS codes,2016,export_usd,526475106.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2016,import_usd,846815679.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2017,export_usd,528037355.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2017,import_usd,895252174.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2018,export_usd,584362136.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2018,import_usd,984252165.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2019,export_usd,615357769.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2019,import_usd,1046381394.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2020,export_usd,585153026.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2020,import_usd,994854995.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2021,export_usd,769527819.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2021,import_usd,1103563036.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2022,export_usd,817950644.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2022,import_usd,1034408835.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2023,export_usd,720311323.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2023,import_usd,1070272825.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2024,export_usd,825297825.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2024,import_usd,1057902900.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2025,export_usd,883158230.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,totals,All medical HS codes,2025,import_usd,1313231165.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2016,export_usd,3208788.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2016,import_usd,58559735.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2016,export_usd,1083888.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2016,import_usd,255303.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2016,export_usd,2910241.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2016,import_usd,14885592.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2016,export_usd,7201064.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2016,import_usd,102482346.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2016,export_usd,34011881.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2016,import_usd,395517.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2016,export_usd,2014185.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2016,import_usd,69672.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2016,export_usd,23056629.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2016,import_usd,24841324.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2016,export_usd,5023351.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2016,import_usd,2295673.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2016,export_usd,265907.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2016,import_usd,145875.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2016,export_usd,385500.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2016,import_usd,10941761.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2016,export_usd,14806194.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2016,import_usd,4874635.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2016,export_usd,548888.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2016,import_usd,8967026.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2016,export_usd,24619628.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2016,import_usd,6805066.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2016,export_usd,8555601.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2016,import_usd,25452987.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2016,export_usd,2328745.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2016,import_usd,1536080.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2016,export_usd,725331.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2016,import_usd,37420023.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2016,export_usd,26581724.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2016,import_usd,9440494.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2016,export_usd,32911473.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2016,import_usd,60212263.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2016,export_usd,22104966.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2016,import_usd,113082346.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2016,export_usd,14309081.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2016,import_usd,17488309.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2016,export_usd,99938511.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2016,import_usd,240667939.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2016,export_usd,21862.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2016,import_usd,637724.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2016,export_usd,299303.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2016,import_usd,10582508.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2016,export_usd,1134.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2016,import_usd,836540.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2016,export_usd,22786322.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2016,import_usd,21835643.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2016,export_usd,532233.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2016,import_usd,596236.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2016,export_usd,102227979.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2016,import_usd,20919418.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2016,export_usd,73222912.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2016,import_usd,37116028.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2016,export_usd,791785.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2016,import_usd,13471616.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2017,export_usd,4334099.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2017,import_usd,58312081.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2017,export_usd,1188602.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2017,import_usd,375525.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2017,export_usd,2403903.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2017,import_usd,20688355.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2017,export_usd,9264580.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2017,import_usd,106644362.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2017,export_usd,41819766.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2017,import_usd,104988.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2017,export_usd,1562965.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2017,import_usd,302919.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2017,export_usd,22063960.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2017,import_usd,19499604.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2017,export_usd,3376128.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2017,import_usd,1947729.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2017,export_usd,362026.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2017,import_usd,53106.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2017,export_usd,82461.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2017,import_usd,40240140.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2017,export_usd,12838812.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2017,import_usd,4061928.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2017,export_usd,132327.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2017,import_usd,10674277.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2017,export_usd,27876540.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2017,import_usd,9368719.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2017,export_usd,6599807.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2017,import_usd,29646107.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2017,export_usd,2423074.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2017,import_usd,2314710.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2017,export_usd,666100.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2017,import_usd,47884394.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2017,export_usd,23221592.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2017,import_usd,9659481.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2017,export_usd,25018636.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2017,import_usd,29239606.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2017,export_usd,24189647.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2017,import_usd,110032011.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2017,export_usd,27592046.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2017,import_usd,25107732.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2017,export_usd,91297696.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2017,import_usd,241525880.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2017,export_usd,10673.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2017,import_usd,229459.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2017,export_usd,385654.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2017,import_usd,16941640.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2017,export_usd,0.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2017,import_usd,2017037.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2017,export_usd,21207626.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2017,import_usd,24255339.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2017,export_usd,101811.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2017,import_usd,186863.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2017,export_usd,103150034.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2017,import_usd,30598069.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2017,export_usd,74136625.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2017,import_usd,39168689.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2017,export_usd,730165.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2017,import_usd,14171424.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2018,export_usd,3053639.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2018,import_usd,63045806.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2018,export_usd,778091.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2018,import_usd,382206.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2018,export_usd,2107518.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2018,import_usd,18278009.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2018,export_usd,8957971.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2018,import_usd,111973372.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2018,export_usd,43849759.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2018,import_usd,71669.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2018,export_usd,2200531.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2018,import_usd,386070.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2018,export_usd,26857424.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2018,import_usd,19293872.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2018,export_usd,2181287.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2018,import_usd,1874822.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2018,export_usd,759797.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2018,import_usd,608302.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2018,export_usd,858303.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2018,import_usd,33142380.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2018,export_usd,17124844.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2018,import_usd,4222341.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2018,export_usd,579206.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2018,import_usd,34506643.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2018,export_usd,38371438.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2018,import_usd,10170343.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2018,export_usd,7449478.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2018,import_usd,32636466.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2018,export_usd,3046543.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2018,import_usd,3820914.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2018,export_usd,1280680.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2018,import_usd,61910250.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2018,export_usd,27723504.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2018,import_usd,7882776.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2018,export_usd,21364748.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2018,import_usd,18897429.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2018,export_usd,25769153.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2018,import_usd,115042501.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2018,export_usd,30204760.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2018,import_usd,24717648.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2018,export_usd,73480193.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2018,import_usd,281985600.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2018,export_usd,193167.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2018,import_usd,1428468.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2018,export_usd,328278.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2018,import_usd,15135162.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2018,export_usd,0.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2018,import_usd,1726172.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2018,export_usd,23373434.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2018,import_usd,23410330.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2018,export_usd,155354.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2018,import_usd,312893.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2018,export_usd,148762301.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2018,import_usd,39726907.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2018,export_usd,73025397.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2018,import_usd,42948903.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2018,export_usd,525338.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2018,import_usd,14713911.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2019,export_usd,3561736.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2019,import_usd,57041290.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2019,export_usd,575309.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2019,import_usd,325486.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2019,export_usd,2030300.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2019,import_usd,19300824.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2019,export_usd,11211151.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2019,import_usd,117179449.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2019,export_usd,46198152.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2019,import_usd,165582.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2019,export_usd,1608254.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2019,import_usd,147887.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2019,export_usd,32456706.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2019,import_usd,20744375.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2019,export_usd,1633984.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2019,import_usd,1639375.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2019,export_usd,364424.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2019,import_usd,104249.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2019,export_usd,602474.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2019,import_usd,47787928.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2019,export_usd,16740986.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2019,import_usd,3770521.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2019,export_usd,103613.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2019,import_usd,9450206.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2019,export_usd,38909319.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2019,import_usd,11721567.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2019,export_usd,8380514.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2019,import_usd,51054200.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2019,export_usd,3487692.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2019,import_usd,2900928.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2019,export_usd,2255197.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2019,import_usd,94384696.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2019,export_usd,35792956.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2019,import_usd,6954377.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2019,export_usd,30345067.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2019,import_usd,22177418.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2019,export_usd,22107180.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2019,import_usd,116032891.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2019,export_usd,25033159.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2019,import_usd,22690785.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2019,export_usd,54217867.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2019,import_usd,302316069.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2019,export_usd,181799.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2019,import_usd,3693114.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2019,export_usd,760359.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2019,import_usd,18309034.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2019,export_usd,127600.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2019,import_usd,2211153.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2019,export_usd,16999720.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2019,import_usd,21993161.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2019,export_usd,236873.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2019,import_usd,453040.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2019,export_usd,170083160.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2019,import_usd,42859679.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2019,export_usd,88059715.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2019,import_usd,33552687.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2019,export_usd,1292503.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2019,import_usd,15419423.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2020,export_usd,5226389.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2020,import_usd,44000894.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2020,export_usd,923614.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2020,import_usd,388068.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2020,export_usd,434872.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2020,import_usd,16704464.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2020,export_usd,9573471.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2020,import_usd,108744118.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2020,export_usd,39928071.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2020,import_usd,302693.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2020,export_usd,850185.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2020,import_usd,17953.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2020,export_usd,27250605.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2020,import_usd,14469872.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2020,export_usd,2830608.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2020,import_usd,2004857.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2020,export_usd,137951.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2020,import_usd,32692.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2020,export_usd,777006.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2020,import_usd,39838699.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2020,export_usd,14974526.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2020,import_usd,3260829.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2020,export_usd,0.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2020,import_usd,10144526.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2020,export_usd,41703114.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2020,import_usd,10930055.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2020,export_usd,5799168.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2020,import_usd,39696146.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2020,export_usd,2045386.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2020,import_usd,1629952.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2020,export_usd,2361403.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2020,import_usd,93714695.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2020,export_usd,40246185.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2020,import_usd,8811839.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2020,export_usd,33993653.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2020,import_usd,24915076.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2020,export_usd,21252222.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2020,import_usd,117223863.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2020,export_usd,23609115.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2020,import_usd,26711512.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2020,export_usd,61769902.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2020,import_usd,311570710.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2020,export_usd,179215.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2020,import_usd,2652210.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2020,export_usd,6253669.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2020,import_usd,13216658.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2020,export_usd,1664.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2020,import_usd,2646547.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2020,export_usd,17059981.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2020,import_usd,16838608.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2020,export_usd,414448.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2020,import_usd,686983.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2020,export_usd,141735662.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2020,import_usd,39870676.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2020,export_usd,83212712.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2020,import_usd,30700442.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2020,export_usd,608229.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2020,import_usd,13129358.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2021,export_usd,5176288.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2021,import_usd,47564531.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2021,export_usd,2247178.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2021,import_usd,212640.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2021,export_usd,1257000.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2021,import_usd,22831162.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2021,export_usd,13424285.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2021,import_usd,114618357.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2021,export_usd,61826535.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2021,import_usd,313854.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2021,export_usd,1395699.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2021,import_usd,119072.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2021,export_usd,37360737.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2021,import_usd,16674616.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2021,export_usd,6924157.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2021,import_usd,2349758.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2021,export_usd,203323.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2021,import_usd,321646.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2021,export_usd,1888828.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2021,import_usd,38028122.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2021,export_usd,11290432.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2021,import_usd,2854588.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2021,export_usd,0.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2021,import_usd,437635.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2021,export_usd,47746151.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2021,import_usd,11045884.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2021,export_usd,9928892.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2021,import_usd,52916218.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2021,export_usd,2203983.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2021,import_usd,2258621.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2021,export_usd,1014586.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2021,import_usd,169059287.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2021,export_usd,79732861.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2021,import_usd,12132356.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2021,export_usd,28970506.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2021,import_usd,18606147.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2021,export_usd,19220343.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2021,import_usd,116836340.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2021,export_usd,24307285.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2021,import_usd,19360542.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2021,export_usd,110065701.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2021,import_usd,339913390.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2021,export_usd,142078.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2021,import_usd,281784.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2021,export_usd,773589.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2021,import_usd,13489593.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2021,export_usd,71150.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2021,import_usd,2421211.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2021,export_usd,26990166.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2021,import_usd,20455073.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2021,export_usd,123585.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2021,import_usd,354381.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2021,export_usd,167181355.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2021,import_usd,40663782.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2021,export_usd,107343744.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2021,import_usd,24253780.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2021,export_usd,717382.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2021,import_usd,13188666.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2022,export_usd,6345661.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2022,import_usd,46889442.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2022,export_usd,3302349.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2022,import_usd,119802.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2022,export_usd,1366586.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2022,import_usd,22411173.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2022,export_usd,10163421.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2022,import_usd,107365534.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2022,export_usd,79912897.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2022,import_usd,458916.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2022,export_usd,2093819.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2022,import_usd,38123.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2022,export_usd,40012013.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2022,import_usd,17191455.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2022,export_usd,11905824.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2022,import_usd,4148735.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2022,export_usd,479141.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2022,import_usd,1082197.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2022,export_usd,1840585.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2022,import_usd,32782304.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2022,export_usd,8672528.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2022,import_usd,3037787.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2022,export_usd,0.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2022,import_usd,4294205.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2022,export_usd,44305947.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2022,import_usd,11130969.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2022,export_usd,9980418.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2022,import_usd,37638378.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2022,export_usd,2753948.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2022,import_usd,2684362.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2022,export_usd,870242.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2022,import_usd,120563707.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2022,export_usd,85120817.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2022,import_usd,8091519.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2022,export_usd,40011171.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2022,import_usd,18588081.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2022,export_usd,25107269.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2022,import_usd,97488496.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2022,export_usd,18948407.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2022,import_usd,17477430.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2022,export_usd,141692339.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2022,import_usd,372705062.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2022,export_usd,53518.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2022,import_usd,56357.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2022,export_usd,1459598.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2022,import_usd,9521987.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2022,export_usd,136354.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2022,import_usd,1410029.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2022,export_usd,18144275.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2022,import_usd,16381438.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2022,export_usd,609163.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2022,import_usd,175572.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2022,export_usd,174891427.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2022,import_usd,39088579.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2022,export_usd,87018873.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2022,import_usd,27020936.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2022,export_usd,752054.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2022,import_usd,14566260.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2023,export_usd,6091435.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2023,import_usd,40300053.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2023,export_usd,4159371.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2023,import_usd,180532.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2023,export_usd,1969999.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2023,import_usd,40059593.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2023,export_usd,9056548.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2023,import_usd,117453501.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2023,export_usd,75616071.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2023,import_usd,1190698.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2023,export_usd,1604471.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2023,import_usd,154580.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2023,export_usd,33654798.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2023,import_usd,13298918.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2023,export_usd,10227816.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2023,import_usd,3840318.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2023,export_usd,535119.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2023,import_usd,445077.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2023,export_usd,1905748.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2023,import_usd,33280568.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2023,export_usd,5365988.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2023,import_usd,3047824.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2023,export_usd,0.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2023,import_usd,345907.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2023,export_usd,37358819.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2023,import_usd,8706339.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2023,export_usd,8457377.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2023,import_usd,39589222.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2023,export_usd,2799146.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2023,import_usd,4524408.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2023,export_usd,1710323.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2023,import_usd,57003264.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2023,export_usd,46313891.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2023,import_usd,8577480.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2023,export_usd,36156618.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2023,import_usd,17321843.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2023,export_usd,28459224.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2023,import_usd,106991905.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2023,export_usd,23360616.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2023,import_usd,31223148.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2023,export_usd,134137535.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2023,import_usd,439070091.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2023,export_usd,66372.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2023,import_usd,256843.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2023,export_usd,422644.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2023,import_usd,13588541.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2023,export_usd,29100.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2023,import_usd,3038319.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2023,export_usd,16707832.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2023,import_usd,18203105.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2023,export_usd,730827.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2023,import_usd,213796.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2023,export_usd,153176478.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2023,import_usd,31016602.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2023,export_usd,79131984.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2023,import_usd,20548304.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2023,export_usd,1105173.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2023,import_usd,16802046.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2024,export_usd,5711006.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2024,import_usd,36894988.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2024,export_usd,4257223.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2024,import_usd,72785.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2024,export_usd,1268388.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2024,import_usd,36292878.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2024,export_usd,11894141.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2024,import_usd,81719695.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2024,export_usd,69783994.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2024,import_usd,1223830.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2024,export_usd,1206292.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2024,import_usd,94772.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2024,export_usd,57994856.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2024,import_usd,15187099.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2024,export_usd,9404990.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2024,import_usd,3524894.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2024,export_usd,709050.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2024,import_usd,311107.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2024,export_usd,1390814.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2024,import_usd,30368094.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2024,export_usd,7366782.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2024,import_usd,2618499.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2024,export_usd,0.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2024,import_usd,212778.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2024,export_usd,37080002.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2024,import_usd,8195537.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2024,export_usd,7627137.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2024,import_usd,37986006.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2024,export_usd,2224551.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2024,import_usd,2616606.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2024,export_usd,1890371.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2024,import_usd,62727844.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2024,export_usd,45942042.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2024,import_usd,8483902.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2024,export_usd,43246177.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2024,import_usd,14604581.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2024,export_usd,38127970.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2024,import_usd,87707962.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2024,export_usd,30127981.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2024,import_usd,38678679.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2024,export_usd,163248653.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2024,import_usd,503077678.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2024,export_usd,94321.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2024,import_usd,60908.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2024,export_usd,1460213.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2024,import_usd,7712335.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2024,export_usd,306259.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2024,import_usd,2250697.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2024,export_usd,23086964.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2024,import_usd,16050328.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2024,export_usd,930855.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2024,import_usd,201591.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2024,export_usd,182320974.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2024,import_usd,24716968.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2024,export_usd,75951210.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2024,import_usd,21149471.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2024,export_usd,644609.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2024,import_usd,13160388.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2025,export_usd,10850709.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial joints,2025,import_usd,37008682.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2025,export_usd,4182924.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Artificial teeth,2025,import_usd,236413.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2025,export_usd,2307394.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,CT scanners,2025,import_usd,32364102.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2025,export_usd,19366460.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Catheters, cannulae & similar",2025,import_usd,72959553.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2025,export_usd,69616784.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental X-ray apparatus,2025,import_usd,671906.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2025,export_usd,1610733.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental drill engines,2025,import_usd,96823.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2025,export_usd,38033348.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Dental fittings (incl. implants),2025,import_usd,9638474.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2025,export_usd,13161067.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,ECG machines,2025,import_usd,5017739.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2025,export_usd,301048.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Hearing aids,2025,import_usd,608801.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2025,export_usd,1261010.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,MRI scanners,2025,import_usd,31350113.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2025,export_usd,4762702.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Mechano-therapy & massage apparatus,2025,import_usd,2442219.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2025,export_usd,2.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Medical radiation apparatus (non-X-ray),2025,import_usd,3105424.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2025,export_usd,37949106.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,"Needles (tubular metal, suture)",2025,import_usd,9283176.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2025,export_usd,6257622.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ophthalmic instruments,2025,import_usd,45580818.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2025,export_usd,8127696.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Orthopedic & fracture appliances,2025,import_usd,18180051.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2025,export_usd,2559837.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other artificial body parts,2025,import_usd,71578952.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2025,export_usd,37901308.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other dental instruments,2025,import_usd,11526589.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2025,export_usd,38877987.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other electro-diagnostic apparatus,2025,import_usd,26999687.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2025,export_usd,28673669.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other implanted / worn appliances,2025,import_usd,74280656.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2025,export_usd,25485470.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical X-ray apparatus,2025,import_usd,37412305.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2025,export_usd,216656073.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Other medical instruments (catch-all),2025,import_usd,723606394.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2025,export_usd,94850.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Pacemakers,2025,import_usd,2849766.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2025,export_usd,183255.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Respiratory therapy apparatus,2025,import_usd,9755001.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2025,export_usd,21605.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Scintigraphic apparatus,2025,import_usd,839605.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2025,export_usd,27581614.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Syringes,2025,import_usd,16779301.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2025,export_usd,1297258.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,UV / infrared apparatus,2025,import_usd,253057.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2025,export_usd,208416208.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,Ultrasound scanners,2025,import_usd,32355222.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2025,export_usd,76627468.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray parts & accessories,2025,import_usd,22545622.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2025,export_usd,993023.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
+korea_us_trade,by_product,X-ray tubes,2025,import_usd,13904714.0,USD,"Korea Customs Service, Trade Statistics by Item & Country (data.go.kr)",2026-11-28
